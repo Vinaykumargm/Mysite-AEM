@@ -1,0 +1,249 @@
+<!--<div data-sly-use.placeholderTemplate="core/wcm/components/commons/v1/templates.html">-->
+<!--</div></sly>-->
+<!--<sly data-sly-call="${placeholderTemplate.placeholder @ isEmpty=true}"></sly>-->
+<!--<section class="xyz-banner" data-sly-use.banner="com.mycompany.aem.core.models.BannerModelImpl">-->
+
+<!--    <div class="banner-image">-->
+<!--        <img src="${banner.bannerImage @ context='uri'}"-->
+<!--             alt="${banner.title || 'Banner image'}" />-->
+<!--    </div>-->
+
+<!--    <div class="banner-content">-->
+<!--        <h2>${banner.title}</h2>-->
+<!--        <p>${banner.description}</p>-->
+
+<!--        <sly data-sly-test="${banner.ctaText && banner.ctaLink}">-->
+<!--            <a href="${banner.ctaLink @ context='uri'}"-->
+<!--               target="${banner.ctaTarget}"-->
+<!--               class="cta-button">-->
+<!--                ${banner.ctaText}-->
+<!--            </a>-->
+<!--        </sly>-->
+<!--    </div>-->
+
+<!--</section>-->
+<!--<style>-->
+<!--    .xyz-banner {-->
+<!--      position: relative;-->
+<!--      height: 300px; /* adjust as needed */-->
+<!--      color: #fff;-->
+<!--      font-family: 'Georgia', serif;-->
+<!--      background-size: cover;-->
+<!--      background-position: center;-->
+<!--      background-repeat: no-repeat;-->
+<!--      border-radius: 8px;-->
+<!--      box-shadow: 0 4px 10px rgba(0,0,0,0.3);-->
+<!--      display: flex;-->
+<!--      justify-content: flex-end; /* align content to right */-->
+<!--      align-items: center;-->
+<!--      overflow: hidden;-->
+<!--    }-->
+
+<!--    .banner-content {-->
+<!--      background-color: rgba(0, 0, 0, 0.5); /* translucent black behind text */-->
+<!--      padding: 40px 50px;-->
+<!--      max-width: 450px;-->
+<!--      margin-right: 30px; /* some space from right edge */-->
+<!--      border-radius: 5px;-->
+<!--      box-shadow: 0 0 15px rgba(0,0,0,0.4);-->
+<!--    }-->
+
+<!--    .banner-content h2 {-->
+<!--      font-size: 2.8rem;-->
+<!--      margin-bottom: 20px;-->
+<!--      font-weight: 700;-->
+<!--      line-height: 1.2;-->
+<!--    }-->
+
+<!--    .banner-content p {-->
+<!--      font-size: 1.15rem;-->
+<!--      line-height: 1.5;-->
+<!--      margin-bottom: 30px;-->
+<!--    }-->
+
+<!--    .cta-button {-->
+<!--      display: inline-block;-->
+<!--      text-decoration: none;-->
+<!--      color: #fff;-->
+<!--      border-bottom: 1.5px solid #fff;-->
+<!--      font-weight: 600;-->
+<!--      letter-spacing: 1.3px;-->
+<!--      padding-bottom: 3px;-->
+<!--      transition: border-color 0.3s ease, color 0.3s ease;-->
+<!--    }-->
+
+<!--    .cta-button:hover {-->
+<!--      border-color: #f2b632;-->
+<!--      color: #f2b632;-->
+<!--    }-->
+
+<!--    /* Responsive */-->
+<!--    @media (max-width: 768px) {-->
+<!--      .xyz-banner {-->
+<!--        height: auto;-->
+<!--        padding: 40px 20px;-->
+<!--        justify-content: center;-->
+<!--      }-->
+<!--      .banner-content {-->
+<!--        max-width: 100%;-->
+<!--        margin: 0;-->
+<!--        padding: 20px;-->
+<!--        background-color: rgba(0,0,0,0.6);-->
+<!--      }-->
+<!--      .banner-content h2 {-->
+<!--        font-size: 2rem;-->
+<!--      }-->
+<!--      .banner-content p {-->
+<!--        font-size: 1rem;-->
+<!--      }-->
+<!--    }-->
+<!--</style>-->
+
+
+
+<!--<section class="xyz-banner" data-sly-use.banner="com.mycompany.aem.core.models.BannerModel">-->
+
+<!--    <div class="banner-image" style="background-image: url('${banner.bannerImage @ context='uri'}');" role="img" aria-label="${banner.title}"></div>-->
+
+<!--    <div class="banner-content">-->
+<!--        <h2>${banner.title}</h2>-->
+<!--        <p>${banner.description}</p>-->
+
+<!--        <sly data-sly-test="${banner.ctaText && banner.ctaLink}">-->
+<!--            <a href="${banner.ctaLink @ context='uri'}"-->
+<!--               target="${banner.ctaTarget}"-->
+<!--               class="cta-button">-->
+<!--                ${banner.ctaText}-->
+<!--            </a>-->
+<!--        </sly>-->
+<!--    </div>-->
+
+<!--</section>-->
+
+<!--<section class="xyz-banner"-->
+<!--         data-sly-use.banner="com.mycompany.aem.core.models.BannerModel"-->
+<!--         style="background-image: url('${banner.bannerImage @ context='uri'}');"-->
+<!--         data-banner-header-image="${banner.bannerHeaderImage}">-->
+
+<!--    <div class="banner-content">-->
+<!--        <h2>${banner.title}</h2>-->
+<!--        <p>${banner.description}</p>-->
+
+<!--        <sly data-sly-test="${banner.ctaText && banner.ctaLink}">-->
+<!--            <a href="${banner.ctaLink @ context='uri'}"-->
+<!--               target="${banner.ctaTarget}"-->
+<!--               class="cta-button">-->
+<!--                ${banner.ctaText}-->
+<!--            </a>-->
+<!--        </sly>-->
+<!--    </div>-->
+
+<!--</section>-->
+
+<section class="xyz-banner"
+         data-sly-use.banner="com.mycompany.aem.core.models.BannerModel"
+         style="background-image: url('${banner.bannerImage @ context='uri'}');"
+         data-banner-header-image="${banner.bannerHeaderImage @ context='attribute'}">
+
+    <div class="banner-content">
+        <h2 data-sly-test="${banner.title}">${banner.title @ context='html'}</h2>
+        <p data-sly-test="${banner.description}">${banner.description @ context='html'}</p>
+
+        <a data-sly-test="${banner.ctaText && banner.ctaLink}"
+           href="${banner.ctaLink @ context='uri'}"
+           target="${banner.ctaTarget @ context='attribute'}"
+           class="cta-button">
+            ${banner.ctaText @ context='html'}
+        </a>
+    </div>
+</section>
+
+
+<!--<section class="xyz-banner" data-banner-header-image="${bannerModel.bannerHeaderImage}">-->
+<!--    <div class="banner-content">-->
+<!--        <h2>${bannerModel.title}</h2>-->
+<!--        <p>${bannerModel.description}</p>-->
+<!--        <a href="${bannerModel.ctaLink}" target="${bannerModel.ctaTarget}" class="cta-button">-->
+<!--            ${bannerModel.ctaText}-->
+<!--        </a>-->
+<!--    </div>-->
+<!--</section>-->
+
+
+<!-- Inline CSS for the banner -->
+<style>
+    .xyz-banner {
+        position: relative;
+        height: 300px; /* adjust as needed */
+        color: #fff;
+        font-family: 'Georgia', serif;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        border-radius: 8px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        display: flex;
+        justify-content: flex-end; /* align content to right */
+        align-items: center;
+        overflow: hidden;
+    }
+
+    .banner-content {
+        background-color: rgba(0, 0, 0, 0.5); /* translucent black behind text */
+        padding: 40px 50px;
+        max-width: 450px;
+        margin-right: 30px;
+        border-radius: 5px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.4);
+    }
+
+    .banner-content h2 {
+        font-size: 2.8rem;
+        margin-bottom: 20px;
+        font-weight: 700;
+        line-height: 1.2;
+    }
+
+    .banner-content p {
+        font-size: 1.15rem;
+        line-height: 1.5;
+        margin-bottom: 30px;
+    }
+
+    .cta-button {
+        display: inline-block;
+        text-decoration: none;
+        color: #fff;
+        border-bottom: 1.5px solid #fff;
+        font-weight: 600;
+        letter-spacing: 1.3px;
+        padding-bottom: 3px;
+        transition: border-color 0.3s ease, color 0.3s ease;
+    }
+
+    .cta-button:hover {
+        border-color: #f2b632;
+        color: #f2b632;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        .xyz-banner {
+            height: auto;
+            padding: 40px 20px;
+            justify-content: center;
+        }
+        .banner-content {
+            max-width: 100%;
+            margin: 0;
+            padding: 20px;
+            background-color: rgba(0,0,0,0.6);
+        }
+        .banner-content h2 {
+            font-size: 2rem;
+        }
+        .banner-content p {
+            font-size: 1rem;
+        }
+    }
+</style>

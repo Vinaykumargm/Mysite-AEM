@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root
+        xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+        xmlns:cq="http://www.day.com/jcr/cq/1.0"
+        xmlns:jcr="http://www.jcp.org/jcr/1.0"
+        jcr:primaryType="cq:Component"
+        jcr:title="Banner"
+        jcr:description="A banner component for XYZ Retail Ltd. allowing authors to set an image, title, description, and CTA."
+        componentGroup="My AEM Site - Content"
+        cq:isContainer="false"
+        cq:dialogMode="floating"/>

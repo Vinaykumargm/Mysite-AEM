@@ -1,0 +1,46 @@
+<!--<sly data-sly-use.clientlib="/libs/granite/sightly/templates/clientlib.html">-->
+<!--<div data-sly-use.placeholderTemplate="core/wcm/components/commons/v1/templates.html">-->
+<!--</div></sly>-->
+<!--<sly data-sly-call="${placeholderTemplate.placeholder @ isEmpty=true}"></sly>-->
+<!--<sly data-sly-call="${clientlib.css @categories='mysite.base'}"></sly>-->
+<!--<sly data-sly-use.model="com.mycompany.aem.core.models.Byline">-->
+<!--    <div data-sly-test="${model.getName}">-->
+<!--        ${model.getName}-->
+<!--        <ul data-sly-list.item="${model.getOccupations}">-->
+<!--            <li>${item}</li>-->
+<!--        </ul>-->
+<!--    </div>-->
+<!--</sly>-->
+
+<div class="login-form-container" data-sly-use.clientlib="/libs/granite/sightly/templates/clientlib.html">
+    <sly data-sly-call="${clientlib.css @ categories='mysite.loginform'}"></sly>
+
+    <div class="login-form-wrapper">
+        <h2>Simple Login Form</h2>
+
+        <form id="loginForm" class="login-form">
+            <div class="form-group">
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" required
+                       placeholder="Enter your username" class="form-control" />
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required
+                       placeholder="Enter your password" class="form-control" />
+            </div>
+
+            <div class="form-group">
+                <button type="submit" id="submitBtn" class="btn btn-primary">
+                    <span class="button-text">Login</span>
+                    <span class="spinner" style="display: none;">Processing...</span>
+                </button>
+            </div>
+        </form>
+
+        <div id="responseMessage" class="response-message" style="display: none;"></div>
+    </div>
+
+    <sly data-sly-call="${clientlib.js @ categories='mysite.loginform'}"></sly>
+</div>

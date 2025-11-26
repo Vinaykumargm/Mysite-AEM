@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metatype:MetaData xmlns:metatype="http://www.osgi.org/xmlns/metatype/v1.2.0" localization="OSGI-INF/l10n/com.mycompany.aem.core.schedulers.SimpleSchedulerConfiguration">
+  <OCD id="com.mycompany.aem.core.schedulers.SimpleSchedulerConfiguration" name="SimpleSchedulerConfiguration OCD" description="SimpleSchedulerConfiguration OCD description">
+    <AD id="scheduler.name" type="String" name="Scheduler name" description="Scheduler name" default="practice"/>
+    <AD id="scheduler.expression" type="String" name="Cron job expression" description="Cron job expression" default="0\ *\ *\ *\ *\ ?"/>
+    <AD id="enable.scheduler" type="Boolean" name="Enable Scheduler" description="Enable Scheduler" default="true"/>
+    <AD id="concurrent.scheduler" type="Boolean" name="Concurrent Scheduler" description="Concurrent Scheduler" default="false"/>
+    <AD id="customProperty" type="String" name="Custom Property" description="Custom Property" default="Test"/>
+  </OCD>
+  <Designate pid="com.mycompany.aem.core.schedulers.PracticeScheduledTask">
+    <Object ocdref="com.mycompany.aem.core.schedulers.SimpleSchedulerConfiguration"/>
+  </Designate>
+</metatype:MetaData>

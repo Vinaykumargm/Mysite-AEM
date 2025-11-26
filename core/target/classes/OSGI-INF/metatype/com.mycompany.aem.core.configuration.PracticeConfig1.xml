@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metatype:MetaData xmlns:metatype="http://www.osgi.org/xmlns/metatype/v1.2.0" localization="OSGI-INF/l10n/com.mycompany.aem.core.configuration.PracticeConfig1">
+  <OCD id="com.mycompany.aem.core.configuration.PracticeConfig1" name="Practice OCD Configuration" description="Practice OCD Configuration description">
+    <AD id="name" type="String" name="String Config Example Name" description="String Config Example Description" default="Test"/>
+    <AD id="supported.countries" type="String" cardinality="2147483647" name="String[] Config Example Name" description="String[] Config Example Description" default="India,United\ States"/>
+  </OCD>
+  <Designate pid="com.mycompany.aem.core.services.serviceImpl.PracticeOCDServiceImp">
+    <Object ocdref="com.mycompany.aem.core.configuration.PracticeConfig1"/>
+  </Designate>
+</metatype:MetaData>

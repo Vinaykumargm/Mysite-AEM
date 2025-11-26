@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<scr:component xmlns:scr="http://www.osgi.org/xmlns/scr/v1.3.0" name="com.mycompany.aem.core.servlets.UserInfoServlet" immediate="true">
+  <property name="sling.servlet.paths" type="String" value="/bin/userinfo"/>
+  <property name="sling.servlet.methods" type="String">GET
+POST</property>
+  <property name="service.description" type="String" value="User Info Servlet"/>
+  <property name="service.vendor" type="String" value="Example Corp"/>
+  <service>
+    <provide interface="javax.servlet.Servlet"/>
+  </service>
+  <reference name="userInfoService" interface="com.mycompany.aem.core.services.UserInfoService" field="userInfoService"/>
+  <implementation class="com.mycompany.aem.core.servlets.UserInfoServlet"/>
+</scr:component>

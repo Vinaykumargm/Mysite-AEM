@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<scr:component xmlns:scr="http://www.osgi.org/xmlns/scr/v1.3.0" name="com.mycompany.aem.core.services.serviceImpl.UserInfoServiceImpl" immediate="true" activate="activate" modified="modified">
+  <property name="defaultUsername" type="String" value="vinay"/>
+  <property name="defaultEmail" type="String" value="john.doe@example.com"/>
+  <property name="defaultLocation" type="String" value="New York"/>
+  <property name="service.description" type="String" value="User Info Service Implementation"/>
+  <property name="service.vendor" type="String" value="Example Corp"/>
+  <service>
+    <provide interface="com.mycompany.aem.core.services.UserInfoService"/>
+  </service>
+  <implementation class="com.mycompany.aem.core.services.serviceImpl.UserInfoServiceImpl"/>
+</scr:component>

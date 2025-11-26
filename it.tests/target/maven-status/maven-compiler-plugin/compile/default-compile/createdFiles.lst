@@ -1,0 +1,4 @@
+com/mycompany/aem/it/tests/GetPageIT.class
+com/mycompany/aem/it/tests/CreatePageIT.class
+com/mycompany/aem/it/tests/PublishPageValidationIT.class
+com/mycompany/aem/it/tests/HtmlUnitClient.class

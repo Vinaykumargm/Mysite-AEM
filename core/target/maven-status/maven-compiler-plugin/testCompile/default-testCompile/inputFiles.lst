@@ -1,0 +1,6 @@
+/Users/vinaykumar/Desktop/mysite/core/src/test/java/com/mycompany/aem/core/models/HelloWorldModelTest.java
+/Users/vinaykumar/Desktop/mysite/core/src/test/java/com/mycompany/aem/core/filters/LoggingFilterTest.java
+/Users/vinaykumar/Desktop/mysite/core/src/test/java/com/mycompany/aem/core/testcontext/AppAemContext.java
+/Users/vinaykumar/Desktop/mysite/core/src/test/java/com/mycompany/aem/core/schedulers/SimpleScheduledTaskTest.java
+/Users/vinaykumar/Desktop/mysite/core/src/test/java/com/mycompany/aem/core/servlets/SimpleServletTest.java
+/Users/vinaykumar/Desktop/mysite/core/src/test/java/com/mycompany/aem/core/listeners/SimpleResourceListenerTest.java

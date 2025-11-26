@@ -1,0 +1,66 @@
+<!--<div class="image-link" data-sly-use.model="com.mycompany.aem.core.models.ImageLinkModel">-->
+
+<!--    &lt;!&ndash; Debug info in author mode &ndash;&gt;-->
+<!--    <div data-sly-test="${wcmmode.edit}" style="background: #f0f0f0; padding: 10px; margin: 10px 0; border: 1px solid #ccc;">-->
+<!--        <p><strong>Debug Info:</strong></p>-->
+<!--        <p>Has Items: ${model.hasItems}</p>-->
+<!--        <p>Item Count: ${model.itemCount}</p>-->
+<!--        <div data-sly-list.debugItem="${model.imageLinkItems}">-->
+<!--            <p>Item ${debugItemList.index + 1}: Image=${debugItem.image}, Link=${debugItem.link}, Target=${debugItem.target}</p>-->
+<!--        </div>-->
+<!--    </div>-->
+
+<!--    &lt;!&ndash; Actual component rendering &ndash;&gt;-->
+<!--    <div class="image-link__container" data-sly-test="${model.hasItems}">-->
+<!--        <div class="image-link__item" data-sly-list.item="${model.imageLinkItems}">-->
+<!--            <a href="${item.link @ context='uri'}"-->
+<!--               target="${item.target @ context='attribute'}"-->
+<!--               class="image-link__link"-->
+<!--               data-sly-test="${item.valid}">-->
+<!--                <img src="${item.image @ context='uri'}"-->
+<!--                     alt="Linked Image ${itemList.index + 1}"-->
+<!--                     class="image-link__image"-->
+<!--                     loading="lazy"/>-->
+<!--            </a>-->
+<!--        </div>-->
+<!--    </div>-->
+
+<!--    &lt;!&ndash; Placeholder for empty component &ndash;&gt;-->
+<!--    <div class="cq-placeholder"-->
+<!--         data-emptytext="Image Link Component - Add up to 3 images"-->
+<!--         data-sly-test="${!model.hasItems && wcmmode.edit}">-->
+<!--    </div>-->
+<!--</div>-->
+<div class="image-link" data-sly-use.model="com.mycompany.aem.core.models.ImageLinkModel">
+
+    <!-- Debug info in author mode -->
+    <div data-sly-test="${wcmmode.edit}" style="background: #f0f0f0; padding: 10px; margin: 10px 0; border: 1px solid #ccc;">
+        <p><strong>Debug Info:</strong></p>
+        <p>Has Items: ${model.hasItems}</p>
+        <p>Item Count: ${model.itemCount}</p>
+        <div data-sly-list.item="${model.imageLinkItems}">
+            <p>Item ${itemList.count}: Image=${item.image}, Link=${item.link}, Target=${item.target}</p>
+        </div>
+    </div>
+
+    <!-- Actual component rendering -->
+    <div class="image-link__container" data-sly-test="${model.hasItems}">
+        <div class="image-link__item" data-sly-list.item="${model.imageLinkItems}">
+            <a href="${item.link @ context='uri'}"
+               target="${item.target @ context='attribute'}"
+               class="image-link__link"
+               data-sly-test="${item.valid}">
+                <img src="${item.image @ context='uri'}"
+                     alt="Linked Image ${itemList.count}"
+                     class="image-link__image"
+                     loading="lazy"/>
+            </a>
+        </div>
+    </div>
+
+    <!-- Placeholder for empty component -->
+    <div class="cq-placeholder"
+         data-emptytext="Image Link Component - Add up to 3 images"
+         data-sly-test="${!model.hasItems && wcmmode.edit}">
+    </div>
+</div>

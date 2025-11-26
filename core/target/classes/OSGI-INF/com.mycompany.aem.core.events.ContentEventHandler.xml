@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<scr:component xmlns:scr="http://www.osgi.org/xmlns/scr/v1.3.0" name="com.mycompany.aem.core.events.ContentEventHandler" immediate="true">
+  <property name="event.topics" type="String">org/apache/sling/api/resource/Resource/ADDED
+org/apache/sling/api/resource/Resource/CHANGED</property>
+  <property name="event.filter" type="String" value="(path=/content/mysite/*)"/>
+  <service>
+    <provide interface="org.osgi.service.event.EventHandler"/>
+  </service>
+  <implementation class="com.mycompany.aem.core.events.ContentEventHandler"/>
+</scr:component>

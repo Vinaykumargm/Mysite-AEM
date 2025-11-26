@@ -1,0 +1,47 @@
+<sly data-sly-use.model="com.mycompany.aem.core.models.ImageLinkModel"/>
+<style>
+    /* ===== Image Link Component Styles ===== */
+    .image-link-component {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        flex-wrap: wrap;
+        margin: 20px auto;
+        max-width: 1200px;
+    }
+    .image-link-component a {
+        text-decoration: none;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .image-link-component img {
+        width: 350px;
+        height: auto;
+        border-radius: 6px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .image-link-component img:hover {
+        transform: scale(1.05);
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+    }
+    /* Optional: Responsive stacking (if needed later) */
+    @media (max-width: 768px) {
+        .image-link-component {
+            flex-direction: column;
+        }
+        .image-link-component img {
+            width: 100%;
+            max-width: 500px;
+        }
+    }
+</style>
+<div class="image-link-component">
+    <sly data-sly-list.image="${model.images}">
+        <a href="${image.link @ context='uri'}"
+           target="${image.target}">
+            <img src="${image.path @ context='uri'}"
+                 alt="Linked image ${imageList.index}" />
+        </a>
+    </sly>
+</div>

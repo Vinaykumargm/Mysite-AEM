@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<scr:component xmlns:scr="http://www.osgi.org/xmlns/scr/v1.3.0" name="com.mycompany.aem.core.workflows.ContentProcessingWorkflow" immediate="true">
+  <property name="service.description" type="String" value="LH Content Processing Workflow Step"/>
+  <property name="process.label" type="String" value="LH Content Processing Step"/>
+  <property name="description" type="String" value="Processes content and adds custom properties"/>
+  <service>
+    <provide interface="com.adobe.granite.workflow.exec.WorkflowProcess"/>
+  </service>
+  <implementation class="com.mycompany.aem.core.workflows.ContentProcessingWorkflow"/>
+</scr:component>

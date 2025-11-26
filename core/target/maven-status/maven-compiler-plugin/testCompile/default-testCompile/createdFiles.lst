@@ -1,0 +1,7 @@
+com/mycompany/aem/core/listeners/SimpleResourceListenerTest.class
+com/mycompany/aem/core/testcontext/AppAemContext$1.class
+com/mycompany/aem/core/schedulers/SimpleScheduledTaskTest.class
+com/mycompany/aem/core/servlets/SimpleServletTest.class
+com/mycompany/aem/core/testcontext/AppAemContext.class
+com/mycompany/aem/core/filters/LoggingFilterTest.class
+com/mycompany/aem/core/models/HelloWorldModelTest.class

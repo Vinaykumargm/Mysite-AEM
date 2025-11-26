@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metatype:MetaData xmlns:metatype="http://www.osgi.org/xmlns/metatype/v1.2.0" localization="OSGI-INF/l10n/com.mycompany.aem.core.configuration.WeatherConfig">
+  <OCD id="com.mycompany.aem.core.configuration.WeatherConfig" name="weather report" description="testing weather report in different environments">
+    <AD id="apiUrl" type="String" name="API URL" description="Weather API endpoint URL" default="https://api.weather.com/dev"/>
+    <AD id="apiKey" type="String" name="API Key" description="API key for authentication" default="dev-key-123"/>
+    <AD id="environment" type="String" name="Environment" description="Current environment" default="DEV"/>
+    <AD id="maxRequestsPerHour" type="Integer" name="Max Requests Per Hour" description="API rate limit" default="100"/>
+    <AD id="enableDebugLogging" type="Boolean" name="Enable Debug Logging" description="Enable detailed logs" default="true"/>
+  </OCD>
+  <Designate pid="com.mycompany.aem.core.services.serviceImpl.WeatherServiceImpl">
+    <Object ocdref="com.mycompany.aem.core.configuration.WeatherConfig"/>
+  </Designate>
+</metatype:MetaData>

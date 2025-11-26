@@ -1,0 +1,7 @@
+{
+  "apiUrl": "https://api.example.com/v1/",
+  "apiKey": "sk-12345ABCDE67890FGHIJ",
+  "environment": "AUTHOR",
+  "maxRequestsPerHour": 1000,
+  "enableDebugLogging": true
+}

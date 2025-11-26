@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<scr:component xmlns:scr="http://www.osgi.org/xmlns/scr/v1.3.0" name="com.mycompany.aem.core.schedulers.PracticeScheduledTask" immediate="true" activate="activate" deactivate="deactivate" modified="modified">
+  <property name="scheduler.name" type="String" value="practice"/>
+  <property name="scheduler.expression" type="String" value="0 * * * * ?"/>
+  <property name="enable.scheduler" type="Boolean" value="true"/>
+  <property name="concurrent.scheduler" type="Boolean" value="false"/>
+  <property name="customProperty" type="String" value="Test"/>
+  <service>
+    <provide interface="com.mycompany.aem.core.schedulers.PracticeScheduledTask"/>
+  </service>
+  <reference name="scheduler" interface="org.apache.sling.commons.scheduler.Scheduler" field="scheduler"/>
+  <implementation class="com.mycompany.aem.core.schedulers.PracticeScheduledTask"/>
+</scr:component>

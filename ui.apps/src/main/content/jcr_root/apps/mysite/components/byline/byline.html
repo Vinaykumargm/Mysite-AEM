@@ -1,0 +1,13 @@
+<sly data-sly-use.clientlib="/libs/granite/sightly/templates/clientlib.html">
+<div data-sly-use.placeholderTemplate="core/wcm/components/commons/v1/templates.html">
+</div></sly>
+<sly data-sly-call="${placeholderTemplate.placeholder @ isEmpty=true}"></sly>
+<sly data-sly-call="${clientlib.css @categories='mysite.base'}"></sly>
+<sly data-sly-use.model="com.mycompany.aem.core.models.Byline">
+    <div data-sly-test="${model.getName}">
+        ${model.getName}
+        <ul data-sly-list.item="${model.getOccupations}">
+            <li>${item}</li>
+        </ul>
+    </div>
+</sly>

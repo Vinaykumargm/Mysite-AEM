@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<scr:component xmlns:scr="http://www.osgi.org/xmlns/scr/v1.3.0" name="com.mycompany.aem.core.services.serviceImpl.WeatherServiceImpl" immediate="true" activate="activate" modified="modified">
+  <property name="apiUrl" type="String" value="https://api.weather.com/dev"/>
+  <property name="apiKey" type="String" value="dev-key-123"/>
+  <property name="environment" type="String" value="DEV"/>
+  <property name="maxRequestsPerHour" type="Integer" value="100"/>
+  <property name="enableDebugLogging" type="Boolean" value="true"/>
+  <property name="service.description" type="String" value="Simple Weather Service"/>
+  <property name="service.vendor" type="String" value="Demo Company"/>
+  <service>
+    <provide interface="com.mycompany.aem.core.services.WeatherService"/>
+  </service>
+  <implementation class="com.mycompany.aem.core.services.serviceImpl.WeatherServiceImpl"/>
+</scr:component>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<scr:component xmlns:scr="http://www.osgi.org/xmlns/scr/v1.3.0" name="com.mycompany.aem.core.services.serviceImpl.PracticeServiceImpl">
+  <service>
+    <provide interface="com.mycompany.aem.core.services.PracticeService"/>
+  </service>
+  <reference name="resolverFactory" interface="org.apache.sling.api.resource.ResourceResolverFactory" field="resolverFactory"/>
+  <implementation class="com.mycompany.aem.core.services.serviceImpl.PracticeServiceImpl"/>
+</scr:component>

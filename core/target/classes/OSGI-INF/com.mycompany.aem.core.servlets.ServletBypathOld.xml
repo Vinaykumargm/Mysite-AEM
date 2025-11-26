@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<scr:component xmlns:scr="http://www.osgi.org/xmlns/scr/v1.3.0" name="com.mycompany.aem.core.servlets.ServletBypathOld">
+  <property name="sling.servlet.paths" type="String" value="/back/practice"/>
+  <property name="sling.servlet.method" type="String" value="GET"/>
+  <property name="sling.servlet.selectors" type="String" value="one,two"/>
+  <property name="sling.servlet.extensions" type="String" value="txt"/>
+  <service>
+    <provide interface="javax.servlet.Servlet"/>
+  </service>
+  <implementation class="com.mycompany.aem.core.servlets.ServletBypathOld"/>
+</scr:component>

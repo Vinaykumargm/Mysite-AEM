@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+          jcr:primaryType="nt:unstructured"
+          jcr:title="Login Form"
+          sling:resourceType="cq/gui/components/authoring/dialog">
+    <content
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="granite/ui/components/coral/foundation/container">
+        <items jcr:primaryType="nt:unstructured">
+            <tabs
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="granite/ui/components/coral/foundation/tabs"
+                    maximized="{Boolean}false">
+                <items jcr:primaryType="nt:unstructured">
+                    <properties
+                            jcr:primaryType="nt:unstructured"
+                            jcr:title="Properties"
+                            sling:resourceType="granite/ui/components/coral/foundation/container"
+                            margin="{Boolean}true">
+                        <items jcr:primaryType="nt:unstructured">
+                            <columns
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                                    margin="{Boolean}true">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <column
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <title
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                    emptyText="Enter the form title to display."
+                                                    fieldDescription="The title displayed above the login form."
+                                                    fieldLabel="Form Title"
+                                                    name="./title"
+                                                    value="User Login"/>
+                                            <submitButtonText
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                    emptyText="Enter the submit button text."
+                                                    fieldDescription="The text displayed on the submit button."
+                                                    fieldLabel="Submit Button Text"
+                                                    name="./submitButtonText"
+                                                    value="Login"/>
+                                            <redirectUrl
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/pathfield"
+                                                    emptyText="Select redirect page after successful login."
+                                                    fieldDescription="The page to redirect to after successful login."
+                                                    fieldLabel="Success Redirect URL"
+                                                    name="./redirectUrl"
+                                                    rootPath="/content"/>
+                                            <enableValidation
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                    fieldDescription="Enable real-time client-side form validation."
+                                                    fieldLabel="Enable Validation"
+                                                    name="./enableValidation"
+                                                    text="Enable client-side validation"
+                                                    uncheckedValue="false"
+                                                    value="true"/>
+                                            <showLabels
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                    fieldDescription="Show or hide field labels."
+                                                    fieldLabel="Show Labels"
+                                                    name="./showLabels"
+                                                    text="Show field labels"
+                                                    uncheckedValue="false"
+                                                    value="true"/>
+                                        </items>
+                                    </column>
+                                </items>
+                            </columns>
+                        </items>
+                    </properties>
+                    <styling
+                            jcr:primaryType="nt:unstructured"
+                            jcr:title="Styling"
+                            sling:resourceType="granite/ui/components/coral/foundation/container"
+                            margin="{Boolean}true">
+                        <items jcr:primaryType="nt:unstructured">
+                            <columns
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                                    margin="{Boolean}true">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <column
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <formWidth
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                                    fieldDescription="Select the width of the login form."
+                                                    fieldLabel="Form Width"
+                                                    name="./formWidth">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <small
+                                                            jcr:primaryType="nt:unstructured"
+                                                            text="Small (300px)"
+                                                            value="small"/>
+                                                    <medium
+                                                            jcr:primaryType="nt:unstructured"
+                                                            selected="{Boolean}true"
+                                                            text="Medium (400px)"
+                                                            value="medium"/>
+                                                    <large
+                                                            jcr:primaryType="nt:unstructured"
+                                                            text="Large (500px)"
+                                                            value="large"/>
+                                                </items>
+                                            </formWidth>
+                                            <theme
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                                    fieldDescription="Select the color theme for the form."
+                                                    fieldLabel="Theme"
+                                                    name="./theme">
+                                                <items jcr:primaryType="nt:unstructured">
+                                                    <default
+                                                            jcr:primaryType="nt:unstructured"
+                                                            selected="{Boolean}true"
+                                                            text="Default"
+                                                            value="default"/>
+                                                    <dark
+                                                            jcr:primaryType="nt:unstructured"
+                                                            text="Dark"
+                                                            value="dark"/>
+                                                    <light
+                                                            jcr:primaryType="nt:unstructured"
+                                                            text="Light"
+                                                            value="light"/>
+                                                </items>
+                                            </theme>
+                                            <cssClass
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                    emptyText="Enter additional CSS classes."
+                                                    fieldDescription="Additional CSS classes to apply to the form container."
+                                                    fieldLabel="CSS Classes"
+                                                    name="./cssClass"/>
+                                        </items>
+                                    </column>
+                                </items>
+                            </columns>
+                        </items>
+                    </styling>
+                    <advanced
+                            jcr:primaryType="nt:unstructured"
+                            jcr:title="Advanced"
+                            sling:resourceType="granite/ui/components/coral/foundation/container"
+                            margin="{Boolean}true">
+                        <items jcr:primaryType="nt:unstructured">
+                            <columns
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                                    margin="{Boolean}true">
+                                <items jcr:primaryType="nt:unstructured">
+                                    <column
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/container">
+                                        <items jcr:primaryType="nt:unstructured">
+                                            <servletEndpoint
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                                    emptyText="Enter custom servlet endpoint."
+                                                    fieldDescription="Custom servlet endpoint URL for form submission."
+                                                    fieldLabel="Servlet Endpoint"
+                                                    name="./servletEndpoint"
+                                                    value="/bin/mysite/login"/>
+                                            <timeout
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/numberfield"
+                                                    fieldDescription="Request timeout in milliseconds."
+                                                    fieldLabel="Request Timeout (ms)"
+                                                    name="./timeout"
+                                                    min="1000"
+                                                    max="30000"
+                                                    step="1000"
+                                                    value="10000"/>
+                                            <enableLogging
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                    fieldDescription="Enable console logging for debugging."
+                                                    fieldLabel="Enable Logging"
+                                                    name="./enableLogging"
+                                                    text="Enable console logging"
+                                                    uncheckedValue="false"
+                                                    value="true"/>
+                                            <showTestCredentials
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                                    fieldDescription="Show test credentials hint below the form."
+                                                    fieldLabel="Show Test Credentials"
+                                                    name="./showTestCredentials"
+                                                    text="Show test credentials hint"
+                                                    uncheckedValue="false"
+                                                    value="false"/>
+                                        </items>
+                                    </column>
+                                </items>
+                            </columns>
+                        </items>
+                    </advanced>
+                </items>
+            </tabs>
+        </items>
+    </content>
+</jcr:root>

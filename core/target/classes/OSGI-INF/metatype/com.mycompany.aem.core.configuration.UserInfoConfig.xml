@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metatype:MetaData xmlns:metatype="http://www.osgi.org/xmlns/metatype/v1.2.0" localization="OSGI-INF/l10n/com.mycompany.aem.core.configuration.UserInfoConfig">
+  <OCD id="com.mycompany.aem.core.configuration.UserInfoConfig" name="User Information " description="used to display user details">
+    <AD id="defaultUsername" type="String" name="Default Username" description="Enter default username" default="vinay"/>
+    <AD id="defaultEmail" type="String" name="Default Email" description="Enter default email" default="john.doe@example.com"/>
+    <AD id="defaultLocation" type="String" name="Default Location" description="Enter default location" default="New\ York"/>
+  </OCD>
+  <Designate pid="com.mycompany.aem.core.services.serviceImpl.UserInfoServiceImpl">
+    <Object ocdref="com.mycompany.aem.core.configuration.UserInfoConfig"/>
+  </Designate>
+</metatype:MetaData>
