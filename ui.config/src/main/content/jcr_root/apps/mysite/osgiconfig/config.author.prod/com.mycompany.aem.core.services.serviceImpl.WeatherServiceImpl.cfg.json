@@ -1,7 +1,0 @@
-{
-  "apiUrl": "https://api.example.com/v1/",
-  "apiKey": "PROD-123FERDF",
-  "environment": "PRODUCTION",
-  "maxRequestsPerHour": 1000,
-  "enableDebugLogging": true
-}

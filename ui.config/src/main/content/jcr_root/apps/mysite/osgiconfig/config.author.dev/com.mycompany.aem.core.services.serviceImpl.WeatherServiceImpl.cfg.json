@@ -1,7 +1,0 @@
-{
-  "apiUrl": "https://api.example.com/v1/",
-  "apiKey": "sk-12345",
-  "environment": "STAGE",
-  "maxRequestsPerHour": 1000,
-  "enableDebugLogging": true
-}

@@ -1,7 +1,0 @@
-{
-  "service.ranking": 120,
-  "user.mapping": [
-    "mysite.core:PracticeService=[practiceuser]",
-    "mysite.core:workflow-service=[workflow-service-user]"
-  ]
-}
